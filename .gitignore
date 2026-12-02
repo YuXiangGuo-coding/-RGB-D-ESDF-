@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+install/
+log/
+runs/
+*.db3
+*.mcap
+*.nvblx
+*.ply
